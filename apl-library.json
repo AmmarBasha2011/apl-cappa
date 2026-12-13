@@ -1,0 +1,20 @@
+{
+  "name": "cappa",
+  "package": "cappa",
+  "version": "1.0.0",
+  "title": "مكتبة cappa للغة APL",
+  "description": "مكتبة cappa للغة APL. كلمات عربية للغة APL تلف حزمة cappa.",
+  "entry": "cappa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cappa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cappa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cappa"
+}
